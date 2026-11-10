@@ -7,6 +7,11 @@ Created with [BioRender](https://www.biorender.com)
 
 **[Full documentation](https://deephys-hd-mea.readthedocs.io/en/latest/)**
 
+> **Successor:** [deephys](https://github.com/hornauerp/deephys-py) is the Python version of DeePhys,
+> from raw MaxWell recordings (SpikeInterface, Kilosort 4, Bombcell) to the same features, cell
+> types and phenotyping. New work happens there; this MATLAB toolbox is maintained for existing
+> analyses (bug fixes only). Feature version 7 of both uses the same defaults.
+
 ## Overview
 *DeePhys* was created to facilitate the analysis of extracellular recordings of neuronal cultures using high-density microelectrode arrays (HD-MEAs). *DeePhys* allows users to easily:
 - Extract electrophysiological features from spikesorted HD-MEA recordings
